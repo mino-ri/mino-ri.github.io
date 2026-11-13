@@ -18,8 +18,8 @@ const mosSettingMap = new Map<string, MosSetting>([
         periodCount: 2,
         minMosSize: 6,
         defaultPitch: 7000,
-        minPitch: 1200,
-        maxPitch: 10800,
+        minPitch: 1000,
+        maxPitch: 11000,
         calcFrequency: (mill: number) => (2 ** (mill / 12000)) * 174.6141157165,
     }],
     ["half-octave", {
@@ -36,8 +36,8 @@ const mosSettingMap = new Map<string, MosSetting>([
         periodCount: 2,
         minMosSize: 6,
         defaultPitch: 7000,
-        minPitch: 1200,
-        maxPitch: 10800,
+        minPitch: 1000,
+        maxPitch: 11000,
         calcFrequency: (mill: number) => (3 ** (mill / 12000)) * 120,
     }],
 ])
