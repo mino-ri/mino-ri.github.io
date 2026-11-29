@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Type" content="text/html" />
+  <meta http-equiv="Content-Style-Type" content="text/css" />
+  <meta name="author" content="mino-ri" />
+  <meta name="copyright" content="copyright(C) 2025 mino-ri All rights reserved." />
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" type="text/css" href="./../styles/color_standard.css" />
+  <link rel="stylesheet" type="text/css" href="./../styles/style.css" />
+  <script type="module" src="./../scripts/riemann_zeta.js"></script>
+  <script type="module" src="./../scripts/language_switcher.js"></script>
+  <title>リーマンゼータ関数</title>
+</head>
+
+<body>
+  <header>
+    <a class="back" href="../">back</a>
+    <h1 data-ls-en="Riemann Zeta Function">リーマンゼータ関数</h1>
+    <nav class="language-switcher">
+      <label>
+        <input type="radio" name="language" value="ja" checked />
+        JP
+      </label>
+      <label>
+        <input type="radio" name="language" value="en" />
+        EN
+      </label>
+    </nav>
+  </header>
+  <section>
+    <article class="editor-container">
+      <div class="editor-preview" id="editor_preview">
+        <svg id="zeta_svg" viewBox="0 0 1000 1000">
+          <g id="grid_group"></g>
+          <g id="plot_group"></g>
+        </svg>
+      </div>
+      <div class="editor-control">
+        <div>
+          <p><strong data-ls-en="Input">入力</strong>: <span id="input_label">s = 2.000 + 0.000i</span></p>
+          <p><strong data-ls-en="Output">出力</strong>: <span id="output_label">ζ(s) = 1.6449 + 0.0000i</span></p>
+        </div>
+        <p>
+          <span data-ls-en="Drag the orange dot on the complex plane to change the input s. The large green dot shows ζ(s) computed via analytic continuation. The small green dots and lines trace the partial sums of the defining series ζ(s) = 1 + 1/2^s + 1/3^s + ….">複素平面上のオレンジの点をドラッグして入力 s を変更できます。大きな緑の点は解析接続によって計算された ζ(s) を表します。小さな緑の点と線は、定義級数 ζ(s) = 1 + 1/2^s + 1/3^s + … の部分和をプロットしたものです。</span>
+        </p>
+      </div>
+    </article>
+  </section>
+  <footer>
+    copyright&copy; 2025 mino-ri All rights reserved.
+  </footer>
+</body>
+
+</html>
