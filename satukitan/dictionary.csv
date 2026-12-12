@@ -224,6 +224,8 @@ sasu	名称	0	上	上。	上		上の		up	Up.	up		up; of up		fusu
 ququ	名称	0	星	星。	星		星の		star	Star.	star		of star		
 qafu	名称	0	雲	雲。	雲		雲の		cloud	Cloud.	cloud		of cloud		
 qadu	名称	0	雷	雷	雷		雷の		thunder	Thunder.	thunder		of thunder		
+qafa	名称	0	風	風。	風		風の		wind	Wind.	wind		of wind		
+saqyasfyuda	名称	0	雨	[合成語] {saqya} + {fyuda} 雨。	雨		雨の		rain	[Compound] {saqya} + {fyuda} rain.	rain		of rain		
 nada	名称	0	今	今。	今		今の		now	Now.	now		of now		
 sanada	名称	0	今日	今日。	今日		今日の		today	Today.	today		of today		
 runo	名称	1	グラフ構造	グラフ構造	グラフ構造		グラフ構造の		graph structure	Graph structure.	graph structure		of graph structure		
@@ -243,6 +245,12 @@ sibupyo	状態	0～1	緑、緑の	緑色の。「葉の色」より。	緑	緑�
 baspabi	名称	0	町	町。人が集まって暮らす集合体、およびその場所。	町		町の		town	Town; a collective of people living together, as well as the place itself.	town		of town		
 bano	名称	0	道	道。複数の場所を繋ぐ経路。	道		道の		road	Road; a route connecting multiple locations.	road		of road		
 fube	名称	0	砂	砂。特に砂漠の砂を指す。	砂		砂の		sand	Sand; especially desert sand.	sand		of sand		
+fyuda	名称	0	水	水。代表的な液体。	水		水の		water	Water; the most typical liquid.	water		of water		
+fyudasbano	名称	0	川	[合成語] {fyuda} + {bano} 川。	川		川の		river	[Compound] {fyuda} + {bano} river.	river		of river		
+bepyo	名称	0	土	土。植物を育む物質。	土		土の		soil	Soil; the substance that nurtures plants.	soil		of soil		
+bedu	名称	0	石	石。	石		石の		stone	Stone.	stone		of stone		
+bada	名称	0	山	山。	山		山の		mountain	Mountain.	mountain		of mountain		
+fasi	名称	0	火	火。	火		火の		fire	Fire.	fire		of fire		
 pyosabu	名称	0	葉	葉	葉		葉の		leaf	Leaf.	leaf		of leaf		
 pyake	状態	1	男	男、オス	男、オス	男である	●		male	Male.	male	be male	●		
 pyate	状態	1	女	女、メス	女、メス	女である	●		female	Female.	female	be female	●		
@@ -252,3 +260,6 @@ panosnaditaspyake	名称	0	息子	[合成語] {pano} + {nadita} + {pyake} 息子
 panosnaditaspyate	名称	0	娘	[合成語] {pano} + {nadita} + {pyate} 娘。	娘		娘の		daughter	[Compound] {pano} + {nadita} + {pyate} daughter.	daughter		of daughter; daughter's		
 panosnafitye	名称	0	親	[合成語] {pano} + {nafitye} 親。	親		親の		parent	[Compound] {pano} + {nafitye} parent.	parent		of parent; parent's		
 panosnadita	名称	0	子	[合成語] {pano} + {nadita} 子。	子		子の		child	[Compound] {pano} + {nadita} child.	child		of child; child's		
+panoski	過程	2	結婚	[合成語] {pano} + {ki}。[1] と [2] が結婚する。	結婚	結婚する		●	marry	[Compound] {pano} + {ki}; [1] and [2] get married.	marriage	get married		●	
+panoskispyake	名称	0	夫	[合成語] {pano} + {ki} + {pyake} 夫。	夫		夫の		husband	[Compound] {pano} + {ki} + {pyake} husband.	husband		of husband; husband's		
+panoskispyate	名称	0	妻	[合成語] {pano} + {ki} + {pyate} 妻。	妻		妻の		wife	[Compound] {pano} + {ki} + {pyate} wife.	wife		of wife; wife's		
