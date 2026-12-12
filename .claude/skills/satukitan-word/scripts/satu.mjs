@@ -128,7 +128,7 @@ function cmdCheck() {
         if (p.error) errors.push(`${at}: 綴りが不正 (${p.error})`)
         if (!TYPES.includes(r.type)) errors.push(`${at}: 意味種 '${r.type}' が不明です`)
         if (!PARAMS.test(r.params.replace("〜", "～"))) errors.push(`${at}: 目的語数 '${r.params}' が不正です`)
-        if (r.params.includes("〜")) warns.push(`${at}: 目的語数に波ダッシュ '〜' (U+301C) が使われています ('～' U+FF5E が多数派)`)
+        if (r.params.includes("〜")) warns.push(`${at}: 目的語数に波ダッシュ '〜' (U+301C) が使われています ('～' U+FF5E を使ってください)`)
         if (!r.title) errors.push(`${at}: 見出し (4 列目) が空です`)
         if (!r.titleEn) warns.push(`${at}: 英語見出し (10 列目) が空です`)
         if (r.type === "過程" && !/k(a|u|i|o|e|ya|yu|yo|ye)$|ti$|ki$/.test(r.word)) warns.push(`${at}: 過程語ですが最終音節の子音が k ではありません`)
