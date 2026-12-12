@@ -47,13 +47,13 @@ pegi	状態	1～2	教える	[1] が ([2] に)教えられる。	教え、授業	
 ripegi	状態	1	説明	説明される	説明	説明される	●		be explained	Explained.	explanation	be explained	●		
 podani	状態	1	愛される	愛情。愛される。	愛情	愛される	●		be loved	Affection; being loved.	affection	be loved	●		
 poda	状態	1	好かれる	好意。好かれる。	好意	好かれる	●		be liked	Favor; being liked.	favor	be liked	●		podasma
-podasma	状態	1	嫌われる	[合成語] {pada} + {ma}。反感。嫌われる。	反感	嫌われる	●		be hated	[Compound] {poda} + {ma}; Dislike; being hated.	dislike	be hated	●		poda
+podasma	状態	1	嫌われる	[合成語] {poda} + {ma}。反感。嫌われる。	反感	嫌われる	●		be hated	[Compound] {poda} + {ma}; Dislike; being hated.	dislike	be hated	●		poda
 pogi	状態	1	興味	興味深い。	興味	興味深い、興味を持たれる	●		interest	Interesting.	interest	be interesting	●		
 sage	状態	1	易しい、簡単	易しい。簡単。	簡単	易しい	●		easy	Easy; simple.	easiness	be easy	●		fuge
 fuge	状態	1	難しい、困難	難しい。困難。	困難	難しい	●		difficult	Difficult; hard.	difficulty	be difficult	●		sage
-sipu	状態	1〜2	見える	[1] が見える。[1] が [2] のように見える。	見た目	見える	●	●	be seen; visual	[1] is seen; [1] appears as [2].	visual	be seen	●	●	
+sipu	状態	1～2	見える	[1] が見える。[1] が [2] のように見える。	見た目	見える	●	●	be seen; visual	[1] is seen; [1] appears as [2].	visual	be seen	●	●	
 sipusgoski	状態	1	可視化	[合成語] {sipu} + {go} +  {ki}。可視化	可視化	可視化される	●		visualize	[Compound] {sipu} + {go} + {ki}; visualization.	visualize	be visualized	●		
-nepu	状態	1〜2	音、聞こえる	[1] が聞こえる。[1] が [2]のように聞こえる(音を出す)。	音	聞こえる	●	●	be heard	[1] is heard; [1] sounds like [2].	sound	be heard; sound	●	●	
+nepu	状態	1～2	音、聞こえる	[1] が聞こえる。[1] が [2]のように聞こえる(音を出す)。	音	聞こえる	●	●	be heard	[1] is heard; [1] sounds like [2].	sound	be heard; sound	●	●	
 nepusgi	名称	0	音楽	[合成語] {nepu} + {gi}。音楽。	音楽		音楽の		music	[Compound] {nepu} + {gi}; music.	music		of music		
 nosu	状態	2	比べる	[1] と [2] を比べる。	比較	比べる		●	compare	Compare [1] and [2].	compasison	be compared		●	
 denu	状態	1	使われる、機能	使われる。機能。関数。～機 (抽象的な機械)。	機能	使われる	●		be used; function	Used; function; ~machine (abstract machine).	function	be used	●		
@@ -99,7 +99,7 @@ firukye	過程	1	縮小(二次元〜)	(平面・空間的な量が)狭くなる�
 firutye	結果	1	狭い(二次元〜)	(平面・空間的な量が)狭い、小さい。	狭さ	狭い	●		small	(Area or spatial quantity) narrow; small.	smallness	small	●		diruta
 rika	過程	2	加算	[1]に[2]を加えて、別のものを作ること。【熟語】 {rata} {rikav} (正の数, 自然数)	加算	[1]に[2]を加える		加えて、さらに	add; plus	Add [2] to [1] to create something else.【Idiom】 {rata} {rikav} (“positive number”).	addition	be added; plus		●	makye
 rita	結果	2	和	[1]に[2]を加えて、別のものが作られた状態。	和	[1]に[2]を加えたもの		●	sum	Result of adding [2] to [1]; something else created.	sum	have been added		●	matye
-makye	過程	2	減算	[1]から[2]を取り除くこと。【熟語】 {rata} {makyen} (負の数)	減算	[1]から[2]を引く、取り除く		●	subtract; minus	Remove [2] from [1]. 【Idiom】 {rata} {makyev} (“negative number”).	subtraction	be subtracted		●	rika
+makye	過程	2	減算	[1]から[2]を取り除くこと。【熟語】 {rata} {makyev} (負の数)	減算	[1]から[2]を引く、取り除く		●	subtract; minus	Remove [2] from [1]. 【Idiom】 {rata} {makyev} (“negative number”).	subtraction	be subtracted		●	rika
 matye	結果	2	差	[1]から[2]が取り除かれた状態。	差	[1]から[2]が引かれた、取り除かれた		●	difference	State of [1] with [2] removed.	difference	have been subtracted		●	rita
 nika	過程	2	乗算	[1]を[2]回繰り返す、掛ける。	乗算	[1]を[2]回繰り返す、掛ける		●	multiply	Repeat [1] [2] times; multiply.	multiplication	be multiplied		●	bukye
 nita	結果	2	積	積。繰り返された、掛けられた。	積	[1]が[2]回繰り返された		●	product	Product; repeated or multiplied.	product	have been multiplied		●	butye
@@ -242,13 +242,13 @@ sibuqya	状態	0～1	黄色、黄色い	黄色い。「神聖な色」より。	
 sibupyo	状態	0～1	緑、緑の	緑色の。「葉の色」より。	緑	緑の	●		green	Green; from color of leaf.	green	green	●		
 baspabi	名称	0	町	町。人が集まって暮らす集合体、およびその場所。	町		町の		town	Town; a collective of people living together, as well as the place itself.	town		of town		
 bano	名称	0	道	道。複数の場所を繋ぐ経路。	道		道の		road	Road; a route connecting multiple locations.	road		of road		
-fube	名称	0	砂	砂。特に砂漠の砂を指す。	砂		砂の			Sand; especially desert sand.	sand		of sand		
-pyosabu	名称	0	葉	葉	葉		葉の			Leaf.	leaf		of leaf		
+fube	名称	0	砂	砂。特に砂漠の砂を指す。	砂		砂の		sand	Sand; especially desert sand.	sand		of sand		
+pyosabu	名称	0	葉	葉	葉		葉の		leaf	Leaf.	leaf		of leaf		
 pyake	状態	1	男	男、オス	男、オス	男である	●		male	Male.	male	be male	●		
 pyate	状態	1	女	女、メス	女、メス	女である	●		female	Female.	female	be female	●		
-panosnafityespyake	名称	0	父	[合成語] {pano} + {nafitye} + {pyake} 父。	父		父の			[Compound] {pano} + {nafitye} + {pyake} father.	father		of father; father's		
-panosnafityespyate	名称	0	母	[合成語] {pano} + {nafitye} + {pyate} 母。	母		母の			[Compound] {pano} + {nafitye} + {pyate} mother.	mother		of mother; mother's		
-panosnaditaspyake	名称	0	息子	[合成語] {pano} + {nadita} + {pyake} 息子。	息子		息子の			[Compound] {pano} + {nadita} + {pyake} son.	son		of son; son's		
-panosnaditaspyate	名称	0	娘	[合成語] {pano} + {nadita} + {pyate} 娘。	娘		娘の			[Compound] {pano} + {nadita} + {pyate} daughter.	daughter		of daughter; daughter's		
+panosnafityespyake	名称	0	父	[合成語] {pano} + {nafitye} + {pyake} 父。	父		父の		father	[Compound] {pano} + {nafitye} + {pyake} father.	father		of father; father's		
+panosnafityespyate	名称	0	母	[合成語] {pano} + {nafitye} + {pyate} 母。	母		母の		mother	[Compound] {pano} + {nafitye} + {pyate} mother.	mother		of mother; mother's		
+panosnaditaspyake	名称	0	息子	[合成語] {pano} + {nadita} + {pyake} 息子。	息子		息子の		son	[Compound] {pano} + {nadita} + {pyake} son.	son		of son; son's		
+panosnaditaspyate	名称	0	娘	[合成語] {pano} + {nadita} + {pyate} 娘。	娘		娘の		daughter	[Compound] {pano} + {nadita} + {pyate} daughter.	daughter		of daughter; daughter's		
 panosnafitye	名称	0	親	[合成語] {pano} + {nafitye} 親。	親		親の		parent	[Compound] {pano} + {nafitye} parent.	parent		of parent; parent's		
 panosnadita	名称	0	子	[合成語] {pano} + {nadita} 子。	子		子の		child	[Compound] {pano} + {nadita} child.	child		of child; child's		
