@@ -234,6 +234,7 @@ sanada	名称	0	今日	今日。	今日		今日の		today	Today.	today		of today
 runo	名称	1	グラフ構造	グラフ構造	グラフ構造		グラフ構造の		graph structure	Graph structure.	graph structure		of graph structure		
 detu	名称	0	道具、機械	道具、～機 (具体的な物としての道具)。	道具、機械		～機、道具の		tool	Tool; ~machine (concrete tool).	tool		~machine; of tool		
 pyuso	名称	0	動物	動物。合成語として様々な動物を表す。	動物		動物の		animal	Animal; used in compounds to denote various animals.	animal		of animal		
+pyuke	名称	0	卵	卵。	卵		卵の		egg	Egg.	egg		of egg		
 pano	名称	0	家族	家族。	家族		家族の		family	Family.	family		of family		
 baspano	名称	0	家	[合成語] {ba} + {pano} 家。	家		家の		home; house	[Compound] {ba} + {pano}; home; house.	home; house		of home; of house		
 pyupa	名称	0	ヒト	生物としてのヒト。一般的、社会的な人を表す語は {pa}	ヒト		ヒトの		human (Homo sapiens)	Biological human. general, social human is {pa}	human		of human		
@@ -262,6 +263,11 @@ fubesfasita	名称	0	灰	[合成語] {fube} + {fasita} 灰。	灰		灰の		ash	[
 bedusfasita	名称	0	石炭	[合成語] {bedu} + {fasita} 石炭。	石炭		石炭の		coal	[Compound] {bedu} + {fasita} coal.	coal		of coal		
 qafusfasi	名称	0	煙	[合成語] {qafu} + {fasi} 煙。	煙		煙の		smoke	[Compound] {qafu} + {fasi} smoke.	smoke		of smoke		
 pyosabu	名称	0	葉	葉	葉		葉の		leaf	Leaf.	leaf		of leaf		
+pyoda	名称	0	木	木。	木		木の		tree	Tree.	tree		of tree		
+pyofubu	名称	0	根	根。	根		根の		root	Root.	root		of root		
+pyosi	名称	0	花	花。	花		花の		flower	Flower.	flower		of flower		
+pyoke	名称	0	種子	種子。	種子		種子の		seed	Seed.	seed		of seed		
+pyodasfasita	名称	0	木炭	[合成語] {pyoda} + {fasita} 木炭。	木炭		木炭の		charcoal	[Compound] {pyoda} + {fasita} charcoal.	charcoal		of charcoal		
 pyake	状態	1	男	男、オス	男、オス	男である	●		male	Male.	male	be male	●		
 pyate	状態	1	女	女、メス	女、メス	女である	●		female	Female.	female	be female	●		
 panosnafityespyake	名称	0	父	[合成語] {pano} + {nafitye} + {pyake} 父。	父		父の		father	[Compound] {pano} + {nafitye} + {pyake} father.	father		of father; father's		
