@@ -1,0 +1,28 @@
+name: Satu Kitan dictionary check
+
+on:
+  push:
+    paths:
+      - 'satukitan/*.csv'
+      - '.claude/skills/satukitan-word/scripts/**'
+      - '.github/workflows/satukitan-dictionary-check.yml'
+  pull_request:
+    paths:
+      - 'satukitan/*.csv'
+      - '.claude/skills/satukitan-word/scripts/**'
+      - '.github/workflows/satukitan-dictionary-check.yml'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Check dictionary.csv
+        run: node .claude/skills/satukitan-word/scripts/satu.mjs check
