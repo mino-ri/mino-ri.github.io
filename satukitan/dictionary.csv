@@ -69,6 +69,10 @@ fafuki	過程	1	落ちる	[1] が落ちる。下へ移動すること。	落下	
 fafuti	結果	1	落ちた	[1] が落ちた状態。	落下した状態	落ちた	●		fallen	[1] has fallen.	fallen state	be fallen	●		
 fasuku	過程	1	曲がる	[1] が曲がる。向きが変わること。	曲がり、転回	曲がる	●		bend; turn	[1] bends; [1] turns; its direction changes.	bend; turn	bend; turn	●		
 fasutu	結果	1	曲がった	[1] が曲がった状態。向きが変わった状態。	曲がり目、曲線	曲がった	●		bent; turned	[1] is bent; its direction has changed.	bend; curve	be bent	●		
+susaka	過程	1	立つ、縦になる	[1] が立つ、縦になる。上を向くこと。	起立	立つ、縦になる	●		stand up; become vertical	[1] stands up; [1] becomes vertical; turning upward.	standing up	stand up; become vertical	●		sufukye
+susata	結果	1	立っている、縦	[1] が立っている、縦である。名詞形で「縦」。	縦	立っている、縦である	●		standing; vertical	[1] is standing; [1] is vertical. As a noun, "vertical".	vertical	be standing; be vertical	●		sufutye
+sufukye	過程	1	倒れる、横になる	[1] が倒れる、横になる。下を向くこと。	転倒	倒れる、横になる	●		fall over; lie down	[1] falls over; [1] lies down; turning downward.	falling over	fall over; lie down	●		susaka
+sufutye	結果	1	倒れている、横	[1] が倒れている、横たわっている、横である。名詞形で「横」。	横	倒れている、横たわっている、横である	●		lying; horizontal	[1] has fallen over; [1] is lying; [1] is horizontal. As a noun, "horizontal".	horizontal	be lying; be horizontal	●		susata
 raka	過程	1	数える	数や個数を数えること。[1] が数えられる。	カウント	数えられる	●		be been counting	Counting numbers or quantities; [1] is been counting.	to count	be been counting	●		
 rata	結果	1	数	数。数や個数が数えられた状態。[1] が数えられた、[1] の個数が分かった。	数	数えられた	●		be counted; number	State of counted numbers or quantities; [1] is counted.	number	be counted	●		
 riku	過程	1	書く	(単に文字として)書かれること。	書くこと	(単に文字として)書かれる	●		be written	Act of writing (letters). [1] is been writing.	to write	be been writen	●		
