@@ -56,6 +56,7 @@ sipu	状態	1～2	見える	[1] が見える。[1] が [2] のように見える
 sipusgoski	状態	1	可視化	[合成語] {sipu} + {go} +  {ki}。可視化	可視化	可視化される	●		visualize	[Compound] {sipu} + {go} + {ki}; visualization.	visualize	be visualized	●		
 nepu	状態	1～2	音、聞こえる	[1] が聞こえる。[1] が [2]のように聞こえる(音を出す)。	音	聞こえる	●	●	be heard	[1] is heard; [1] sounds like [2].	sound	be heard; sound	●	●	
 nepusgi	名称	0	音楽	[合成語] {nepu} + {gi}。音楽。	音楽		音楽の		music	[Compound] {nepu} + {gi}; music.	music		of music		
+pyepu	状態	1～2	味	[1] が味を持つ。[1] が [2] のような味がする。	味	味がする	●	●	taste	[1] has a taste; [1] tastes like [2].	taste	taste	●	●	
 nosu	状態	2	比べる	[1] と [2] を比べる。	比較	比べる		●	compare	Compare [1] and [2].	compasison	be compared		●	
 denu	状態	1	使われる、機能	使われる。機能。関数。～機 (抽象的な機械)。	機能	使われる	●		be used; function	Used; function; ~machine (abstract machine).	function	be used	●		
 poga	状態	1	感謝	感謝される。【熟語】{pogas} {u} (ありがとう)	感謝	感謝される	●		thank	Being thanked. 【Idiom】 {pogas} {u} (“thank you”).	thank	be thanked	●		
@@ -268,6 +269,10 @@ pyubuqo	名称	0	鼻	鼻。匂いを感じる部分。	鼻		鼻の		nose	Nose; t
 pyubupye	名称	0	口	口。食べる部分。	口		口の		mouth	Mouth; the part that eats.	mouth		of mouth		
 pyubupyepu	名称	0	舌	舌。口のうち、味を感じる部分。	舌		舌の		tongue	Tongue; the part of the mouth that senses taste.	tongue		of tongue		
 pyubupyebe	名称	0	歯	歯。口のうち、固い部分。	歯		歯の		tooth	Tooth; the hard part of the mouth.	tooth		of tooth		
+pyeka	過程	1	食べる、飲む	[1] が食べられる、飲まれる。(主題を伴って) [主題] が [1] を食べる、飲む。	食事	食べられる、飲まれる	●		eat; drink	[1] is eaten or drunk; (with topic) [topic] eats or drinks [1].	meal	be eaten; be drunk	●		
+pyeta	結果	1	食べた、飲んだ	[1] が食べられた、飲まれた状態。	食べ終わり	食べられた、飲まれた	●		eaten; drunk	[1] has been eaten or drunk.	finished meal	have been eaten; have been drunk	●		
+pyebuki	過程	1	噛む	[1] が噛まれる。(主題を伴って) [主題] が [1] を噛む。食べるために分割すること。	噛むこと、咀嚼	噛まれる	●		bite; chew	[1] is bitten or chewed; (with topic) [topic] bites [1]. Dividing something in order to eat it.	bite; chewing	be bitten; be chewed	●		
+pyebuti	結果	1	噛まれた	[1] が噛まれた状態。	噛み跡	噛まれた	●		bitten; chewed	[1] has been bitten or chewed.	bite mark	have been bitten	●		
 pyubuno	名称	0	首、関節	首、関節。体の部分どうしをつなぐ部分。	首、関節		首、関節の		neck; joint	Neck; joint; a part connecting parts of a body.	neck; joint		of neck; of joint		
 pyubupo	名称	0	胸	胸。	胸		胸の		chest	Chest.	chest		of chest		
 pyubuko	名称	0	腹	腹。体の前面。	腹		腹の		belly	Belly; the front of a body.	belly		of belly		pyubuto
