@@ -43,7 +43,7 @@ node $S free po                  # 「po + 1 音節」の語で使用済みの�
 node $S check                    # dictionary.csv の形式・整合性チェック
 ```
 
-`check` はエラーがあると終了コード 1 を返す (警告のみなら 0)。同じチェックは GitHub Actions (`.github/workflows/satukitan-dictionary-check.yml`) でも satukitan/*.csv の変更時に実行される。作業後は必ず実行し、エラー 0 件で、新しい警告が増えていないことを確認する。既知の警告: `kigana` (結果語だが最終音節が `t` でない例外)。
+`check` はエラーがあると終了コード 1 を返す (警告のみなら 0)。同じチェックは GitHub Actions (`.github/workflows/satukitan-dictionary-check.yml`) でも satukitan/*.csv の変更時に実行される。作業後は必ず実行し、エラー 0 件で、新しい警告が増えていないことを確認する。
 
 ## 手順
 
