@@ -62,7 +62,7 @@ poga	状態	1	感謝	感謝される。【熟語】{pogas} {u} (ありがとう)
 ponisa	状態	1	喜び	喜ばせる。[1] は(主題を)喜ばせる性質がある。	喜び	喜ばせる	●		happy	Happiness. [1] makes someone/topic happy.	happiness	make happy	●		ponifye
 ponifye	状態	1	悲しみ	悲しませる。[1]は(主題を)悲しませる性質がある。	悲しみ	悲しませる	●		sad	Sadness. [1] makes someone/topic sad.	sadness	make sad	●		ponisa
 bubi	状態	2	部分、部分集合	部分集合。[2] は [1] の一部である。	部分集合	～の一部である		●	section; subset	Subset. [2] is section of [1].	subset	be section of		●	
-fabaka	過程	1	動く	[1] が動く。物理的・概念的な位置が移動すること。(主題と補助目的語を伴って)〜に行く、〜から出る。【熟語】{a} ' {fabakas} {a} {doba} {tev} , (私はここへ来る)	移動	動く	●		move	[1] moves; [1] changes physical or conceptual location; (With topic and indirect object) go to ~, leave from ~. 【Idiom】{a} ' {fabakas} {a} {doba} {tev} , (I come here)	movement	move	●		
+fabaka	過程	1	動く	[1] が動く。物理的・概念的な位置が移動すること。(主題と補助目的語を伴って)〜に行く、〜から出る。【熟語】{a} ' {fabakas} {a} {doba} {tev} , (私はここへ来る)【熟語】{a} ' {fabakas} {a} gifu {tev} {pyubufu} {dev} , (私は岐阜へ歩いて行く)	移動	動く	●		move	[1] moves; [1] changes physical or conceptual location; (With topic and indirect object) go to ~, leave from ~. 【Idiom】{a} ' {fabakas} {a} {doba} {tev} , (I come here) 【Idiom】{a} ' {fabakas} {a} gifu {tev} {pyubufu} {dev} , (I walk to Gifu)	movement	move	●		
 fabata	結果	1	動いた	[1] が動いた。物理的・概念的な位置が移動した後の状態。(主題と補助目的語を伴って)〜に着いた、〜から出た。	到着	動いた	●		have moved	[1] have moved; state after a physical or conceptual location has been changed. (With topic and indirect object) arrive at ~, come from ~.	arrival	have moved	●		
 fabakasti	過程	1	止まる	[合成語] {fabaka} + {ti}。[1] が止まる。動きが終わること。	停止	止まる	●		stop	[Compound] {fabaka} + {ti}; [1] stops; movement ends.	stop	stop	●		
 fafuki	過程	1	落ちる	[1] が落ちる。下へ移動すること。	落下	落ちる	●		fall	[1] falls; moving downward.	fall	fall	●		
@@ -178,6 +178,7 @@ na	補助	1	～の時刻に	～に。補助目的語として日付や時刻を�
 bi	機能	1+	〜とともに	～とともに。修飾詞として協力者などを示す。動詞として単純な列挙を表す。		～と～	〜とともに		with	With; as a modifier, indicates cooperation or accompaniment; (as verb) [1] and [2] as simple grouping.		and	with		
 suni	補助	1	〜のために	〜のために。			〜のために		for	For (the sake of).			for		
 ku	補助	1	～によって	～によって。主題にかわって、動作の主を表す。			～によって		by	By; indicates agent of action instead of topic.			by		
+de	補助	1	～を使って、～で	～を使って。～で。補助目的語として、動作の手段や道具を表す。【熟語】{a} ' {fabakas} {a} {doba} {tev} {pyubufu} {dev} , (私はここへ歩いて来る)			～を使って		with; by means of	With; by means of; as an auxiliary object, indicates the means or tool of an action. 【Idiom】{a} ' {fabakas} {a} {doba} {tev} {pyubufu} {dev} , (I walk here)			with; by means of		
 sana	名称	0	(暦の)日	(暦の)日。【熟語】 {sana} {sapotav} (こんにちは / さようなら)	(暦の)日		(暦の)日の		day	Day. Idiom: {sana} {sapotav} (hello / goodbye)	day		of day		
 duna	名称	0	昼	昼。	昼		昼の		noon	Daytime.	noon		of noon		
 funa	名称	0	夜	夜。	夜		夜の		night	Nighttime.	night		of night		
