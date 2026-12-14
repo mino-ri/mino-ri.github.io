@@ -25,8 +25,8 @@ pu,感覚,
 hu,,
 qu,星,
 ru,2,
-to,,
-ko,,
+to,後ろ,ko
+ko,前,to
 do,これ,
 mo,,
 go,存在する,
@@ -36,7 +36,7 @@ no,接続性,mya
 bo,所属・所有,
 po,気持ち,
 ho,どれ,
-qo,,
+qo,匂い,
 ro,3,
 te,終了点,ke
 ke,開始点,te
@@ -112,7 +112,7 @@ sye,,
 fye,,
 nye,,
 bye,,
-pye,,
+pye,味、食べる,
 hye,,
 qye,,
 rye,9,
