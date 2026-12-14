@@ -237,7 +237,13 @@ runo	名称	1	グラフ構造	グラフ構造	グラフ構造		グラフ構造�
 detu	名称	0	道具、機械	道具、～機 (具体的な物としての道具)。	道具、機械		～機、道具の		tool	Tool; ~machine (concrete tool).	tool		~machine; of tool		
 pyuso	名称	0	動物	動物。合成語として様々な動物を表す。	動物		動物の		animal	Animal; used in compounds to denote various animals.	animal		of animal		
 pyuke	名称	0	卵	卵。	卵		卵の		egg	Egg.	egg		of egg		
+pyudu	名称	0	体	体。生き物の全体。	体		体の		body	Body; the whole of a living thing.	body		of body		
 pyubuda	名称	0	肉	肉。生き物の体のうち、主要な柔らかい部分。	肉		肉の		meat; flesh	Meat; flesh; the main soft part of a living body.	meat; flesh		of meat		
+pyubube	名称	0	骨	骨。体の固い部分。	骨		骨の		bone	Bone; the hard part of a body.	bone		of bone		
+pyubufyu	名称	0	血	血。体の液体の部分。	血		血の		blood	Blood; the liquid part of a body.	blood		of blood		
+pyubufi	名称	0	毛	毛。	毛		毛の		hair; fur	Hair; fur.	hair; fur		of hair; fur		
+pyububo	名称	0	内臓	内臓。体の内側の部分。	内臓		内臓の		internal organs	Internal organs; the inner parts of a body.	internal organs		of internal organs		
+pyubupya	名称	0	心臓	心臓。命をつかさどる部分。	心臓		心臓の		heart (organ)	Heart (organ); the part that sustains life.	heart (organ)		of heart (organ)		
 pano	名称	0	家族	家族。	家族		家族の		family	Family.	family		of family		
 baspano	名称	0	家	[合成語] {ba} + {pano} 家。	家		家の		home; house	[Compound] {ba} + {pano}; home; house.	home; house		of home; of house		
 pyupa	名称	0	ヒト	生物としてのヒト。一般的、社会的な人を表す語は {pa}	ヒト		ヒトの		human (Homo sapiens)	Biological human. general, social human is {pa}	human		of human		
