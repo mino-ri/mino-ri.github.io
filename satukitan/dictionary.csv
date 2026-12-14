@@ -142,6 +142,8 @@ fibokye	過程	1	減らされる	消費、中身が減る。	消費	減らされ
 fibotye	結果	1	空っぽ	空っぽ。容量があるものに対して、そこに何もないこと。	空っぽ	空っぽである	●		empty	Empty; nothing inside a container with capacity.	empty	be empty	●		dibota
 kipeki	過程	1	創作される	作られる。創作。人の意思によって作り出されること。	創作	作られる	●		create	Created; made by human will.	creation	be created	●		
 kipeti	結果	1	人工物	作られた。人工物。人の意思によって作り出された状態、そのようなもの。	人工物	作られた	●		artifact	Created state; artificial object; made by human will.	artifact	have been created	●		
+kego	状態	1	生の、元のままの	[1] が元のままである。処理や変化を受ける前の、初期の状態にある。食べ物が生である。	生、原形	元のままである、生である	●		raw; original	[1] is in its original state, before any processing or change; (of food) raw.	rawness; original form	be raw; be original	●		tego
+tego	状態	1	完成形の、加工済みの	[1] が完成形である。処理や加工を受けて、最終的な状態にある。	完成形	加工済みである、完成形である	●		processed; finished	[1] is in its finished state, having undergone processing.	finished form	be processed; be finished	●		kego
 runika	過程	1	並べられる	(特定の順序はなく)並べられる。	並べること	並べられる	●		be arranged	Arranged without specific order.	arrangement	be arranged	●		
 runita	結果	1	並べられた	(特定の順序はなく)並べられた状態。	(無秩序な) 列	並べられた	●		be arranged	Arranged state without specific order.	line; queue	have been arranged	●		
 fanika	過程	1	順序付け、ソート	順序付けられる。ソートされる。特定のルールに従って整列されること。	ソート	ソートされる、整列される	●		be sorted	Ordered; sorted; arranged according to specific rules.	sort	be been sorting	●		
@@ -235,7 +237,7 @@ runo	名称	1	グラフ構造	グラフ構造	グラフ構造		グラフ構造�
 detu	名称	0	道具、機械	道具、～機 (具体的な物としての道具)。	道具、機械		～機、道具の		tool	Tool; ~machine (concrete tool).	tool		~machine; of tool		
 pyuso	名称	0	動物	動物。合成語として様々な動物を表す。	動物		動物の		animal	Animal; used in compounds to denote various animals.	animal		of animal		
 pyuke	名称	0	卵	卵。	卵		卵の		egg	Egg.	egg		of egg		
-pyudabu	名称	0	肉	肉。生き物の体のうち、主要な柔らかい部分。	肉		肉の		meat; flesh	Meat; flesh; the main soft part of a living body.	meat; flesh		of meat		
+pyubuda	名称	0	肉	肉。生き物の体のうち、主要な柔らかい部分。	肉		肉の		meat; flesh	Meat; flesh; the main soft part of a living body.	meat; flesh		of meat		
 pano	名称	0	家族	家族。	家族		家族の		family	Family.	family		of family		
 baspano	名称	0	家	[合成語] {ba} + {pano} 家。	家		家の		home; house	[Compound] {ba} + {pano}; home; house.	home; house		of home; of house		
 pyupa	名称	0	ヒト	生物としてのヒト。一般的、社会的な人を表す語は {pa}	ヒト		ヒトの		human (Homo sapiens)	Biological human. general, social human is {pa}	human		of human		
