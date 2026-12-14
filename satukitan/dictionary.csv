@@ -117,7 +117,7 @@ ripeku	過程	1	記す	意味のある文書として残る、記される。	�
 ripetu	結果	1	本、文書	意味のある文書として記された状態。本や文書。	本、文書	(意味のある文書として)記された	●		book; document	State of being recorded as meaningful document; book or document.	book; document	have been written	●		
 guku	過程	1	解く、計算する	計算される、解かれる。何らかの課題や問題があって、その答えに近づくこと。	計算	計算される、解かれる	●		calculate	Calculated or solved; approaching solution to problem or task.	calculation	be calculated	●		
 gutu	結果	1	答え、解答	答え。(解いたものを)答える。	答え	計算結果となる、(計算結果として)答えられる	●		answer	Answer; solution given.	answer	be answered	●		
-kigana	結果	1	公理、ルール	公理やルールとして取り決めること。{kipona} よりも強く、規則のように守るべきものや、理論の基礎となる公理に使う。	公理、ルール	取り決められる	●		axiom; rule	Established as axiom or rule; stronger than {kipona}; used for rules or foundational axioms in theory.	axiom; rule	be determine as rule	●		
+kigana	状態	1	公理、ルール	公理やルールとして取り決めること。{kipona} よりも強く、規則のように守るべきものや、理論の基礎となる公理に使う。	公理、ルール	取り決められる	●		axiom; rule	Established as axiom or rule; stronger than {kipona}; used for rules or foundational axioms in theory.	axiom; rule	be determine as rule	●		
 poka	過程	1	考え、予想	考えられる、予想される。思考を整理している過程を表す。	考え、予想	～と考えられる	●		be thinked	Considered; expected; process of organizing thought.	thinking	be thinked	●		
 pota	結果	1	意見	意見。思考の結果として、意見として固められること。	意見	意見として持たれている	●		opinion	Opinion; formed as result of thinking.	opinion	held as an opinion	●		
 giku	過程	1	知られる	知られる。ある時点で初めてその知識や情報を得ること。	把握	知られる	●		became known	Become known; obtain knowledge or information for first time.	to be known	became known	●		
@@ -142,6 +142,8 @@ fibokye	過程	1	減らされる	消費、中身が減る。	消費	減らされ
 fibotye	結果	1	空っぽ	空っぽ。容量があるものに対して、そこに何もないこと。	空っぽ	空っぽである	●		empty	Empty; nothing inside a container with capacity.	empty	be empty	●		dibota
 kipeki	過程	1	創作される	作られる。創作。人の意思によって作り出されること。	創作	作られる	●		create	Created; made by human will.	creation	be created	●		
 kipeti	結果	1	人工物	作られた。人工物。人の意思によって作り出された状態、そのようなもの。	人工物	作られた	●		artifact	Created state; artificial object; made by human will.	artifact	have been created	●		
+kego	状態	1	生の、元のままの	[1] が元のままである。処理や変化を受ける前の、初期の状態にある。食べ物が生である。	生、原形	元のままである、生である	●		raw; original	[1] is in its original state, before any processing or change; (of food) raw.	rawness; original form	be raw; be original	●		tego
+tego	状態	1	完成形の、加工済みの	[1] が完成形である。処理や加工を受けて、最終的な状態にある。	完成形	加工済みである、完成形である	●		processed; finished	[1] is in its finished state, having undergone processing.	finished form	be processed; be finished	●		kego
 runika	過程	1	並べられる	(特定の順序はなく)並べられる。	並べること	並べられる	●		be arranged	Arranged without specific order.	arrangement	be arranged	●		
 runita	結果	1	並べられた	(特定の順序はなく)並べられた状態。	(無秩序な) 列	並べられた	●		be arranged	Arranged state without specific order.	line; queue	have been arranged	●		
 fanika	過程	1	順序付け、ソート	順序付けられる。ソートされる。特定のルールに従って整列されること。	ソート	ソートされる、整列される	●		be sorted	Ordered; sorted; arranged according to specific rules.	sort	be been sorting	●		
@@ -234,6 +236,8 @@ sanada	名称	0	今日	今日。	今日		今日の		today	Today.	today		of today
 runo	名称	1	グラフ構造	グラフ構造	グラフ構造		グラフ構造の		graph structure	Graph structure.	graph structure		of graph structure		
 detu	名称	0	道具、機械	道具、～機 (具体的な物としての道具)。	道具、機械		～機、道具の		tool	Tool; ~machine (concrete tool).	tool		~machine; of tool		
 pyuso	名称	0	動物	動物。合成語として様々な動物を表す。	動物		動物の		animal	Animal; used in compounds to denote various animals.	animal		of animal		
+pyuke	名称	0	卵	卵。	卵		卵の		egg	Egg.	egg		of egg		
+pyubuda	名称	0	肉	肉。生き物の体のうち、主要な柔らかい部分。	肉		肉の		meat; flesh	Meat; flesh; the main soft part of a living body.	meat; flesh		of meat		
 pano	名称	0	家族	家族。	家族		家族の		family	Family.	family		of family		
 baspano	名称	0	家	[合成語] {ba} + {pano} 家。	家		家の		home; house	[Compound] {ba} + {pano}; home; house.	home; house		of home; of house		
 pyupa	名称	0	ヒト	生物としてのヒト。一般的、社会的な人を表す語は {pa}	ヒト		ヒトの		human (Homo sapiens)	Biological human. general, social human is {pa}	human		of human		
@@ -262,6 +266,11 @@ fubesfasita	名称	0	灰	[合成語] {fube} + {fasita} 灰。	灰		灰の		ash	[
 bedusfasita	名称	0	石炭	[合成語] {bedu} + {fasita} 石炭。	石炭		石炭の		coal	[Compound] {bedu} + {fasita} coal.	coal		of coal		
 qafusfasi	名称	0	煙	[合成語] {qafu} + {fasi} 煙。	煙		煙の		smoke	[Compound] {qafu} + {fasi} smoke.	smoke		of smoke		
 pyosabu	名称	0	葉	葉	葉		葉の		leaf	Leaf.	leaf		of leaf		
+pyoda	名称	0	木	木。	木		木の		tree	Tree.	tree		of tree		
+pyofubu	名称	0	根	根。	根		根の		root	Root.	root		of root		
+pyosi	名称	0	花	花。	花		花の		flower	Flower.	flower		of flower		
+pyoke	名称	0	種子	種子。	種子		種子の		seed	Seed.	seed		of seed		
+pyodasfasita	名称	0	木炭	[合成語] {pyoda} + {fasita} 木炭。	木炭		木炭の		charcoal	[Compound] {pyoda} + {fasita} charcoal.	charcoal		of charcoal		
 pyake	状態	1	男	男、オス	男、オス	男である	●		male	Male.	male	be male	●		
 pyate	状態	1	女	女、メス	女、メス	女である	●		female	Female.	female	be female	●		
 panosnafityespyake	名称	0	父	[合成語] {pano} + {nafitye} + {pyake} 父。	父		父の		father	[Compound] {pano} + {nafitye} + {pyake} father.	father		of father; father's		
