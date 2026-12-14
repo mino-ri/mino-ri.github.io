@@ -66,6 +66,9 @@ bubi	状態	2	部分、部分集合	部分集合。[2] は [1] の一部であ�
 fabaka	過程	1	動く	[1] が動く。物理的・概念的な位置が移動すること。(主題と補助目的語を伴って)〜に行く、〜から出る。【熟語】{a} ' {fabakas} {a} {doba} {tev} , (私はここへ来る)【熟語】{a} ' {fabakas} {a} gifu {tev} {pyubufu} {dev} , (私は岐阜へ歩いて行く)	移動	動く	●		move	[1] moves; [1] changes physical or conceptual location; (With topic and indirect object) go to ~, leave from ~. 【Idiom】{a} ' {fabakas} {a} {doba} {tev} , (I come here) 【Idiom】{a} ' {fabakas} {a} gifu {tev} {pyubufu} {dev} , (I walk to Gifu)	movement	move	●		
 fabata	結果	1	動いた	[1] が動いた。物理的・概念的な位置が移動した後の状態。(主題と補助目的語を伴って)〜に着いた、〜から出た。	到着	動いた	●		have moved	[1] have moved; state after a physical or conceptual location has been changed. (With topic and indirect object) arrive at ~, come from ~.	arrival	have moved	●		
 fabakasti	過程	1	止まる	[合成語] {fabaka} + {ti}。[1] が止まる。動きが終わること。	停止	止まる	●		stop	[Compound] {fabaka} + {ti}; [1] stops; movement ends.	stop	stop	●		
+fana	状態	1	速さ	[1] が (ある) 速さを持つ。時間あたりの移動の大きさ。	速さ	速さを持つ	●		speed	[1] has a (certain) speed; the amount of movement per time.	speed	have speed	●		
+fanasdita	状態	1	速い	[合成語] {fana} + {dita}。[1] が速い。	速さ	速い	●		fast	[Compound] {fana} + {dita}; [1] is fast.	quickness	be fast	●		fanasfitye
+fanasfitye	状態	1	遅い	[合成語] {fana} + {fitye}。[1] が遅い。	遅さ	遅い	●		slow	[Compound] {fana} + {fitye}; [1] is slow.	slowness	be slow	●		fanasdita
 fafuki	過程	1	落ちる	[1] が落ちる。下へ移動すること。	落下	落ちる	●		fall	[1] falls; moving downward.	fall	fall	●		
 fafuti	結果	1	落ちた	[1] が落ちた状態。	落下した状態	落ちた	●		fallen	[1] has fallen.	fallen state	be fallen	●		
 fasuku	過程	1	曲がる	[1] が曲がる。向きが変わること。	曲がり、転回	曲がる	●		bend; turn	[1] bends; [1] turns; its direction changes.	bend; turn	bend; turn	●		
@@ -300,6 +303,12 @@ fube	名称	0	砂	砂。特に砂漠の砂を指す。	砂		砂の		sand	Sand; e
 fyuda	名称	0	水	水。代表的な液体。	水		水の		water	Water; the most typical liquid.	water		of water		
 fyubeku	過程	1	凍る、固まる	[1] が凍る、固まる。液体が個体になること。	凍結、凝固	凍る、固まる	●		freeze; solidify	[1] freezes; [1] solidifies; a liquid becomes a solid.	freezing; solidification	freeze; solidify	●		
 fyubetu	結果	1	凍った、固まった	[1] が凍った、固まった状態。液体が個体になった状態。	氷結	凍った、固まった	●		frozen; solidified	[1] is frozen; [1] is solidified; a liquid has become a solid.	frozen state	be frozen; be solidified	●		
+muda	名称	0	空気	空気。代表的な気体。	空気		空気の		air	Air; the most typical gas.	air		of air		
+muboka	過程	1	吸う	[1] が吸われる。気体が中へ入ること。(主題を伴って) [主題] が [1] を吸う。	吸入	吸われる	●		inhale; suck in	[1] is drawn in; gas enters; (with topic) [topic] inhales [1].	inhalation	be inhaled	●		mubyukye
+mubota	結果	1	吸った	[1] が吸われた状態。	吸い込んだ状態	吸われた	●		inhaled	[1] has been drawn in.	inhaled state	have been inhaled	●		mubyutye
+mubyukye	過程	1	吹く、吐く	[1] が吹かれる、吐かれる。気体が外へ出ること。(主題を伴って) [主題] が [1] を吹く、吐く。	吹くこと、呼気	吹かれる、吐かれる	●		blow; exhale	[1] is blown out; gas goes out; (with topic) [topic] blows or exhales [1].	blowing; exhalation	be blown; be exhaled	●		muboka
+mubyutye	結果	1	吹いた、吐いた	[1] が吹かれた、吐かれた状態。	吐き出した状態	吹かれた、吐かれた	●		blown; exhaled	[1] has been blown out.	exhaled state	have been blown	●		mubota
+fyupyubusi	名称	0	涙	涙。目の液体。【熟語】{a} ' {goskis} {fyupyubusi} , (私は涙を流す、泣く)	涙		涙の		tear	Tear; the liquid of the eye. 【Idiom】{a} ' {goskis} {fyupyubusi} , (I shed tears; I cry)	tear		of tear		
 fyudasbano	名称	0	川	[合成語] {fyuda} + {bano} 川。	川		川の		river	[Compound] {fyuda} + {bano} river.	river		of river		
 bepyo	名称	0	土	土。植物を育む物質。	土		土の		soil	Soil; the substance that nurtures plants.	soil		of soil		
 bedu	名称	0	石	石。	石		石の		stone	Stone.	stone		of stone		
