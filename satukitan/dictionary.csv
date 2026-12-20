@@ -48,6 +48,7 @@ ripegi	状態	1	説明	説明される	説明	説明される	●		be explained	
 podani	状態	1	愛される	愛情。愛される。	愛情	愛される	●		be loved	Affection; being loved.	affection	be loved	●		
 poda	状態	1	好かれる	好意。好かれる。	好意	好かれる	●		be liked	Favor; being liked.	favor	be liked	●		podasma
 podasma	状態	1	嫌われる	[合成語] {poda} + {ma}。反感。嫌われる。	反感	嫌われる	●		be hated	[Compound] {poda} + {ma}; Dislike; being hated.	dislike	be hated	●		poda
+podu	名称	0	心	心。精神。気持ちの総体。	心		心の		mind; heart	Mind; spirit; the whole of one's feelings.	mind; heart		of mind; heart		
 pogi	状態	1	興味	興味深い。	興味	興味深い、興味を持たれる	●		interest	Interesting.	interest	be interesting	●		
 sage	状態	1	易しい、簡単	易しい。簡単。	簡単	易しい	●		easy	Easy; simple.	easiness	be easy	●		fuge
 fuge	状態	1	難しい、困難	難しい。困難。	困難	難しい	●		difficult	Difficult; hard.	difficulty	be difficult	●		sage
@@ -55,14 +56,27 @@ sipu	状態	1～2	見える	[1] が見える。[1] が [2] のように見える
 sipusgoski	状態	1	可視化	[合成語] {sipu} + {go} +  {ki}。可視化	可視化	可視化される	●		visualize	[Compound] {sipu} + {go} + {ki}; visualization.	visualize	be visualized	●		
 nepu	状態	1～2	音、聞こえる	[1] が聞こえる。[1] が [2]のように聞こえる(音を出す)。	音	聞こえる	●	●	be heard	[1] is heard; [1] sounds like [2].	sound	be heard; sound	●	●	
 nepusgi	名称	0	音楽	[合成語] {nepu} + {gi}。音楽。	音楽		音楽の		music	[Compound] {nepu} + {gi}; music.	music		of music		
+pyepu	状態	1～2	味	[1] が味を持つ。[1] が [2] のような味がする。	味	味がする	●	●	taste	[1] has a taste; [1] tastes like [2].	taste	taste	●	●	
 nosu	状態	2	比べる	[1] と [2] を比べる。	比較	比べる		●	compare	Compare [1] and [2].	compasison	be compared		●	
 denu	状態	1	使われる、機能	使われる。機能。関数。～機 (抽象的な機械)。	機能	使われる	●		be used; function	Used; function; ~machine (abstract machine).	function	be used	●		
 poga	状態	1	感謝	感謝される。【熟語】{pogas} {u} (ありがとう)	感謝	感謝される	●		thank	Being thanked. 【Idiom】 {pogas} {u} (“thank you”).	thank	be thanked	●		
 ponisa	状態	1	喜び	喜ばせる。[1] は(主題を)喜ばせる性質がある。	喜び	喜ばせる	●		happy	Happiness. [1] makes someone/topic happy.	happiness	make happy	●		ponifye
 ponifye	状態	1	悲しみ	悲しませる。[1]は(主題を)悲しませる性質がある。	悲しみ	悲しませる	●		sad	Sadness. [1] makes someone/topic sad.	sadness	make sad	●		ponisa
 bubi	状態	2	部分、部分集合	部分集合。[2] は [1] の一部である。	部分集合	～の一部である		●	section; subset	Subset. [2] is section of [1].	subset	be section of		●	
-fabaka	過程	1	動く	[1] が動く。物理的・概念的な位置が移動すること。(主題と補助目的語を伴って)〜に行く、〜から出る。	移動	動く	●		move	[1] moves; [1] changes physical or conceptual location; (With topic and indirect object) go to ~, leave from ~.	movement	move	●		
+fabaka	過程	1	動く	[1] が動く。物理的・概念的な位置が移動すること。(主題と補助目的語を伴って)〜に行く、〜から出る。【熟語】{a} ' {fabakas} {a} {doba} {tev} , (私はここへ来る)【熟語】{a} ' {fabakas} {a} gifu {tev} {pyubufu} {dev} , (私は岐阜へ歩いて行く)	移動	動く	●		move	[1] moves; [1] changes physical or conceptual location; (With topic and indirect object) go to ~, leave from ~. 【Idiom】{a} ' {fabakas} {a} {doba} {tev} , (I come here) 【Idiom】{a} ' {fabakas} {a} gifu {tev} {pyubufu} {dev} , (I walk to Gifu)	movement	move	●		
 fabata	結果	1	動いた	[1] が動いた。物理的・概念的な位置が移動した後の状態。(主題と補助目的語を伴って)〜に着いた、〜から出た。	到着	動いた	●		have moved	[1] have moved; state after a physical or conceptual location has been changed. (With topic and indirect object) arrive at ~, come from ~.	arrival	have moved	●		
+fabakasti	過程	1	止まる	[合成語] {fabaka} + {ti}。[1] が止まる。動きが終わること。	停止	止まる	●		stop	[Compound] {fabaka} + {ti}; [1] stops; movement ends.	stop	stop	●		
+fana	状態	1	速さ	[1] が (ある) 速さを持つ。時間あたりの移動の大きさ。	速さ	速さを持つ	●		speed	[1] has a (certain) speed; the amount of movement per time.	speed	have speed	●		
+fanasdita	状態	1	速い	[合成語] {fana} + {dita}。[1] が速い。	速さ	速い	●		fast	[Compound] {fana} + {dita}; [1] is fast.	quickness	be fast	●		fanasfitye
+fanasfitye	状態	1	遅い	[合成語] {fana} + {fitye}。[1] が遅い。	遅さ	遅い	●		slow	[Compound] {fana} + {fitye}; [1] is slow.	slowness	be slow	●		fanasdita
+fafuki	過程	1	落ちる	[1] が落ちる。下へ移動すること。	落下	落ちる	●		fall	[1] falls; moving downward.	fall	fall	●		
+fafuti	結果	1	落ちた	[1] が落ちた状態。	落下した状態	落ちた	●		fallen	[1] has fallen.	fallen state	be fallen	●		
+fasuku	過程	1	曲がる	[1] が曲がる。向きが変わること。	曲がり、転回	曲がる	●		bend; turn	[1] bends; [1] turns; its direction changes.	bend; turn	bend; turn	●		
+fasutu	結果	1	曲がった	[1] が曲がった状態。向きが変わった状態。	曲がり目、曲線	曲がった	●		bent; turned	[1] is bent; its direction has changed.	bend; curve	be bent	●		
+susaka	過程	1	立つ、縦になる	[1] が立つ、縦になる。上を向くこと。	起立	立つ、縦になる	●		stand up; become vertical	[1] stands up; [1] becomes vertical; turning upward.	standing up	stand up; become vertical	●		sufukye
+susata	結果	1	立っている、縦	[1] が立っている、縦である。名詞形で「縦」。	縦	立っている、縦である	●		standing; vertical	[1] is standing; [1] is vertical. As a noun, "vertical".	vertical	be standing; be vertical	●		sufutye
+sufukye	過程	1	倒れる、横になる	[1] が倒れる、横になる。下を向くこと。	転倒	倒れる、横になる	●		fall over; lie down	[1] falls over; [1] lies down; turning downward.	falling over	fall over; lie down	●		susaka
+sufutye	結果	1	倒れている、横	[1] が倒れている、横たわっている、横である。名詞形で「横」。	横	倒れている、横たわっている、横である	●		lying; horizontal	[1] has fallen over; [1] is lying; [1] is horizontal. As a noun, "horizontal".	horizontal	be lying; be horizontal	●		susata
 raka	過程	1	数える	数や個数を数えること。[1] が数えられる。	カウント	数えられる	●		be been counting	Counting numbers or quantities; [1] is been counting.	to count	be been counting	●		
 rata	結果	1	数	数。数や個数が数えられた状態。[1] が数えられた、[1] の個数が分かった。	数	数えられた	●		be counted; number	State of counted numbers or quantities; [1] is counted.	number	be counted	●		
 riku	過程	1	書く	(単に文字として)書かれること。	書くこと	(単に文字として)書かれる	●		be written	Act of writing (letters). [1] is been writing.	to write	be been writen	●		
@@ -85,6 +99,10 @@ sidika	過程	1	明るくなる	明るくなること。	明るさ	明るくな�
 sidita	結果	1	明るい	明るい状態。	光	明るい	●		bright	Bright state.	brightness	bright	●		sifitye
 sifikye	過程	1	暗くなる	暗くなること。	暗さ	暗くなる	●		get dark	Becoming dark.	to get dark	get dark	●		sidika
 sifitye	結果	1	暗い	暗い状態。	影、闇	暗い	●		dark	Dark state.	darkness	dark	●		sidita
+syodika	過程	1	熱くなる	[1] が熱くなる。温度が上がること。	加熱	熱くなる	●		get hot	[1] gets hot; the temperature rises.	heating	get hot	●		syofikye
+syodita	結果	1	熱い	[1] が熱い。温度が高い状態。	熱さ	熱い	●		hot	[1] is hot; high temperature.	heat	hot	●		syofitye
+syofikye	過程	1	冷える	[1] が冷える。温度が下がること。	冷却	冷える	●		get cold	[1] gets cold; the temperature falls.	cooling	get cold	●		syodika
+syofitye	結果	1	寒い、冷たい	[1] が寒い、冷たい。温度が低い状態。	寒さ、冷たさ	寒い、冷たい	●		cold	[1] is cold; low temperature.	coldness	cold	●		syodita
 dika	過程	1	増える	(スカラーや離散的な量が)増えること。	増加	増える	●		increase	Increase (scalar or discrete quantity).	increment	increase	●		fikye
 dita	結果	1	多い	(スカラーや離散的な量が)多い。数が大きい。	多さ	多い	●		many	Many; large number (scalar or discrete quantity).	abundance	many	●		fitye
 fikye	過程	1	減る	(スカラーや離散的な量が)減ること。	減少	減る	●		decrese	Decrease (scalar or discrete quantity).	decrement	decrese	●		dika
@@ -113,7 +131,7 @@ ripeku	過程	1	記す	意味のある文書として残る、記される。	�
 ripetu	結果	1	本、文書	意味のある文書として記された状態。本や文書。	本、文書	(意味のある文書として)記された	●		book; document	State of being recorded as meaningful document; book or document.	book; document	have been written	●		
 guku	過程	1	解く、計算する	計算される、解かれる。何らかの課題や問題があって、その答えに近づくこと。	計算	計算される、解かれる	●		calculate	Calculated or solved; approaching solution to problem or task.	calculation	be calculated	●		
 gutu	結果	1	答え、解答	答え。(解いたものを)答える。	答え	計算結果となる、(計算結果として)答えられる	●		answer	Answer; solution given.	answer	be answered	●		
-kigana	結果	1	公理、ルール	公理やルールとして取り決めること。{kipona} よりも強く、規則のように守るべきものや、理論の基礎となる公理に使う。	公理、ルール	取り決められる	●		axiom; rule	Established as axiom or rule; stronger than {kipona}; used for rules or foundational axioms in theory.	axiom; rule	be determine as rule	●		
+kigana	状態	1	公理、ルール	公理やルールとして取り決めること。{kipona} よりも強く、規則のように守るべきものや、理論の基礎となる公理に使う。	公理、ルール	取り決められる	●		axiom; rule	Established as axiom or rule; stronger than {kipona}; used for rules or foundational axioms in theory.	axiom; rule	be determine as rule	●		
 poka	過程	1	考え、予想	考えられる、予想される。思考を整理している過程を表す。	考え、予想	～と考えられる	●		be thinked	Considered; expected; process of organizing thought.	thinking	be thinked	●		
 pota	結果	1	意見	意見。思考の結果として、意見として固められること。	意見	意見として持たれている	●		opinion	Opinion; formed as result of thinking.	opinion	held as an opinion	●		
 giku	過程	1	知られる	知られる。ある時点で初めてその知識や情報を得ること。	把握	知られる	●		became known	Become known; obtain knowledge or information for first time.	to be known	became known	●		
@@ -138,6 +156,8 @@ fibokye	過程	1	減らされる	消費、中身が減る。	消費	減らされ
 fibotye	結果	1	空っぽ	空っぽ。容量があるものに対して、そこに何もないこと。	空っぽ	空っぽである	●		empty	Empty; nothing inside a container with capacity.	empty	be empty	●		dibota
 kipeki	過程	1	創作される	作られる。創作。人の意思によって作り出されること。	創作	作られる	●		create	Created; made by human will.	creation	be created	●		
 kipeti	結果	1	人工物	作られた。人工物。人の意思によって作り出された状態、そのようなもの。	人工物	作られた	●		artifact	Created state; artificial object; made by human will.	artifact	have been created	●		
+kego	状態	1	生の、元のままの	[1] が元のままである。処理や変化を受ける前の、初期の状態にある。食べ物が生である。	生、原形	元のままである、生である	●		raw; original	[1] is in its original state, before any processing or change; (of food) raw.	rawness; original form	be raw; be original	●		tego
+tego	状態	1	完成形の、加工済みの	[1] が完成形である。処理や加工を受けて、最終的な状態にある。	完成形	加工済みである、完成形である	●		processed; finished	[1] is in its finished state, having undergone processing.	finished form	be processed; be finished	●		kego
 runika	過程	1	並べられる	(特定の順序はなく)並べられる。	並べること	並べられる	●		be arranged	Arranged without specific order.	arrangement	be arranged	●		
 runita	結果	1	並べられた	(特定の順序はなく)並べられた状態。	(無秩序な) 列	並べられた	●		be arranged	Arranged state without specific order.	line; queue	have been arranged	●		
 fanika	過程	1	順序付け、ソート	順序付けられる。ソートされる。特定のルールに従って整列されること。	ソート	ソートされる、整列される	●		be sorted	Ordered; sorted; arranged according to specific rules.	sort	be been sorting	●		
@@ -150,6 +170,10 @@ noka	過程	1	開く	開く。扉や入口が通れるようになること。	�
 nota	結果	1	開いている	開いている。扉や入口が通れる状態。	解放	空いている	●		be open	[1] is open; state of doors or entrances passable.	open	be open	●		mitye
 mikye	過程	1	閉まる	閉まる。扉や入口が通れないようになること。	閉じ	閉まる	●		close	[1] close; to make doors or entrances impassable.	closing	close	●		noka
 mitye	結果	1	閉まっている	閉まっている。扉や入口が通れない状態。	閉鎖	閉まっている	●		be closed	[1] is closed; state of doors or entrances impassable.	closed	be closed	●		nota
+ponoka	過程	1	起きる、目覚める	[1] が目覚める。意識が開くこと。	目覚め	起きる、目覚める	●		wake up	[1] wakes up; consciousness opens.	awakening	wake up	●		pomikye
+ponota	結果	1	起きている	[1] が起きている。意識が開いている状態。	覚醒	起きている	●		awake	[1] is awake.	wakefulness	be awake	●		pomitye
+pomikye	過程	1	眠る、寝つく	[1] が眠る、寝つく。意識が閉じること。	入眠	眠る、寝つく	●		fall asleep	[1] falls asleep; consciousness closes.	falling asleep	fall asleep	●		ponoka
+pomitye	結果	1	眠っている	[1] が眠っている。意識が閉じている状態。	眠り	眠っている	●		asleep	[1] is asleep.	sleep	be asleep	●		ponota
 bipeka	過程	1～2	構成する	([2] という要素が) [1] を構成する。	構成	構成する	●	●	build of	[1] is built (of [2]).	construction	be built of	●	●	bupekye
 bipeta	結果	1～2	構成された	[1] が ([2] という要素によって)構成されている。	構造物	構成されている	●	●	structure; consist of	[1] is composed (of [2]).	structure	be composed of	●	●	bupetye
 bupekye	過程	1～2	壊す、分解する	[1] が壊れる。[1] を [2] に分解する。	破壊	破壊される、分解される	●	●	break; decomposition	[1] is broken. [1] is broken down into [2].	destruction	be broken (down into)	●	●	bipeka
@@ -162,6 +186,7 @@ na	補助	1	～の時刻に	～に。補助目的語として日付や時刻を�
 bi	機能	1+	〜とともに	～とともに。修飾詞として協力者などを示す。動詞として単純な列挙を表す。		～と～	〜とともに		with	With; as a modifier, indicates cooperation or accompaniment; (as verb) [1] and [2] as simple grouping.		and	with		
 suni	補助	1	〜のために	〜のために。			〜のために		for	For (the sake of).			for		
 ku	補助	1	～によって	～によって。主題にかわって、動作の主を表す。			～によって		by	By; indicates agent of action instead of topic.			by		
+de	補助	1	～を使って、～で	～を使って。～で。補助目的語として、動作の手段や道具を表す。【熟語】{a} ' {fabakas} {a} {doba} {tev} {pyubufu} {dev} , (私はここへ歩いて来る)			～を使って		with; by means of	With; by means of; as an auxiliary object, indicates the means or tool of an action. 【Idiom】{a} ' {fabakas} {a} {doba} {tev} {pyubufu} {dev} , (I walk here)			with; by means of		
 sana	名称	0	(暦の)日	(暦の)日。【熟語】 {sana} {sapotav} (こんにちは / さようなら)	(暦の)日		(暦の)日の		day	Day. Idiom: {sana} {sapotav} (hello / goodbye)	day		of day		
 duna	名称	0	昼	昼。	昼		昼の		noon	Daytime.	noon		of noon		
 funa	名称	0	夜	夜。	夜		夜の		night	Nighttime.	night		of night		
@@ -224,11 +249,43 @@ sasu	名称	0	上	上。	上		上の		up	Up.	up		up; of up		fusu
 ququ	名称	0	星	星。	星		星の		star	Star.	star		of star		
 qafu	名称	0	雲	雲。	雲		雲の		cloud	Cloud.	cloud		of cloud		
 qadu	名称	0	雷	雷	雷		雷の		thunder	Thunder.	thunder		of thunder		
+qafa	名称	0	風	風。	風		風の		wind	Wind.	wind		of wind		
 nada	名称	0	今	今。	今		今の		now	Now.	now		of now		
 sanada	名称	0	今日	今日。	今日		今日の		today	Today.	today		of today		
 runo	名称	1	グラフ構造	グラフ構造	グラフ構造		グラフ構造の		graph structure	Graph structure.	graph structure		of graph structure		
 detu	名称	0	道具、機械	道具、～機 (具体的な物としての道具)。	道具、機械		～機、道具の		tool	Tool; ~machine (concrete tool).	tool		~machine; of tool		
 pyuso	名称	0	動物	動物。合成語として様々な動物を表す。	動物		動物の		animal	Animal; used in compounds to denote various animals.	animal		of animal		
+pyuke	名称	0	卵	卵。	卵		卵の		egg	Egg.	egg		of egg		
+pyudu	名称	0	体	体。生き物の全体。	体		体の		body	Body; the whole of a living thing.	body		of body		
+pyubuda	名称	0	肉	肉。生き物の体のうち、主要な柔らかい部分。	肉		肉の		meat; flesh	Meat; flesh; the main soft part of a living body.	meat; flesh		of meat		
+pyubube	名称	0	骨	骨。体の固い部分。	骨		骨の		bone	Bone; the hard part of a body.	bone		of bone		
+pyubufyu	名称	0	血	血。体の液体の部分。	血		血の		blood	Blood; the liquid part of a body.	blood		of blood		
+pyubufi	名称	0	毛	毛。	毛		毛の		hair; fur	Hair; fur.	hair; fur		of hair; fur		
+pyubumi	名称	0	肌、皮	肌、皮。体の内と外を隔てる部分。	肌、皮		肌、皮の		skin	Skin; the part that separates the inside of a body from the outside.	skin		of skin		
+pyububo	名称	0	内臓	内臓。体の内側の部分。	内臓		内臓の		internal organs	Internal organs; the inner parts of a body.	internal organs		of internal organs		
+pyubupya	名称	0	心臓	心臓。命をつかさどる部分。	心臓		心臓の		heart (organ)	Heart (organ); the part that sustains life.	heart (organ)		of heart (organ)		
+pyubusa	名称	0	頭	頭。体の上の部分。	頭		頭の		head	Head; the upper part of a body.	head		of head		
+pyubugi	名称	0	脳	脳。	脳		脳の		brain	Brain.	brain		of brain		
+pyubusi	名称	0	目	目。	目		目の		eye	Eye.	eye		of eye		
+pyubune	名称	0	耳	耳。	耳		耳の		ear	Ear.	ear		of ear		
+pyubuqo	名称	0	鼻	鼻。匂いを感じる部分。	鼻		鼻の		nose	Nose; the part that senses smell.	nose		of nose		
+pyubupye	名称	0	口	口。食べる部分。	口		口の		mouth	Mouth; the part that eats.	mouth		of mouth		
+pyubupyepu	名称	0	舌	舌。口のうち、味を感じる部分。	舌		舌の		tongue	Tongue; the part of the mouth that senses taste.	tongue		of tongue		
+pyubupyebe	名称	0	歯	歯。口のうち、固い部分。	歯		歯の		tooth	Tooth; the hard part of the mouth.	tooth		of tooth		
+pyeka	過程	1	食べる、飲む	[1] が食べられる、飲まれる。(主題を伴って) [主題] が [1] を食べる、飲む。	食事	食べられる、飲まれる	●		eat; drink	[1] is eaten or drunk; (with topic) [topic] eats or drinks [1].	meal	be eaten; be drunk	●		
+pyeta	結果	1	食べた、飲んだ	[1] が食べられた、飲まれた状態。	食べ終わり	食べられた、飲まれた	●		eaten; drunk	[1] has been eaten or drunk.	finished meal	have been eaten; have been drunk	●		
+pyebuki	過程	1	噛む	[1] が噛まれる。(主題を伴って) [主題] が [1] を噛む。食べるために分割すること。	噛むこと、咀嚼	噛まれる	●		bite; chew	[1] is bitten or chewed; (with topic) [topic] bites [1]. Dividing something in order to eat it.	bite; chewing	be bitten; be chewed	●		
+pyebuti	結果	1	噛まれた	[1] が噛まれた状態。	噛み跡	噛まれた	●		bitten; chewed	[1] has been bitten or chewed.	bite mark	have been bitten	●		
+pyubuno	名称	0	首、関節	首、関節。体の部分どうしをつなぐ部分。	首、関節		首、関節の		neck; joint	Neck; joint; a part connecting parts of a body.	neck; joint		of neck; of joint		
+pyubupo	名称	0	胸	胸。	胸		胸の		chest	Chest.	chest		of chest		
+pyubuko	名称	0	腹	腹。体の前面。	腹		腹の		belly	Belly; the front of a body.	belly		of belly		pyubuto
+pyubuto	名称	0	背中	背中。体の背面。	背中		背中の		back	Back; the rear of a body.	back		of back		pyubuko
+pyubude	名称	0	手、腕	手、腕。体のうち、物を使う部分。	手、腕		手、腕の		hand; arm	Hand; arm; the part of a body used to handle things.	hand; arm		of hand; of arm		
+pyubufu	名称	0	足、脚	足、脚。体の下の部分。	足、脚		足、脚の		foot; leg	Foot; leg; the lower part of a body.	foot; leg		of foot; of leg		
+pyubufusa	名称	0	太腿	太腿。足の上の部分。	太腿		太腿の		thigh	Thigh; the upper part of a leg.	thigh		of thigh		
+pyubunospyubufu	名称	0	膝	[合成語] {pyubuno} + {pyubufu} 膝。	膝		膝の		knee	[Compound] {pyubuno} + {pyubufu} knee.	knee		of knee		
+pyubute	名称	0	尻尾	尻尾。体の末端。	尻尾		尻尾の		tail	Tail; the end of a body.	tail		of tail		
+pyubuqya	名称	0	角	角。	角		角の		horn	Horn.	horn		of horn		
 pano	名称	0	家族	家族。	家族		家族の		family	Family.	family		of family		
 baspano	名称	0	家	[合成語] {ba} + {pano} 家。	家		家の		home; house	[Compound] {ba} + {pano}; home; house.	home; house		of home; of house		
 pyupa	名称	0	ヒト	生物としてのヒト。一般的、社会的な人を表す語は {pa}	ヒト		ヒトの		human (Homo sapiens)	Biological human. general, social human is {pa}	human		of human		
@@ -243,7 +300,31 @@ sibupyo	状態	0～1	緑、緑の	緑色の。「葉の色」より。	緑	緑�
 baspabi	名称	0	町	町。人が集まって暮らす集合体、およびその場所。	町		町の		town	Town; a collective of people living together, as well as the place itself.	town		of town		
 bano	名称	0	道	道。複数の場所を繋ぐ経路。	道		道の		road	Road; a route connecting multiple locations.	road		of road		
 fube	名称	0	砂	砂。特に砂漠の砂を指す。	砂		砂の		sand	Sand; especially desert sand.	sand		of sand		
+fyuda	名称	0	水	水。代表的な液体。	水		水の		water	Water; the most typical liquid.	water		of water		
+fyubeku	過程	1	凍る、固まる	[1] が凍る、固まる。液体が個体になること。	凍結、凝固	凍る、固まる	●		freeze; solidify	[1] freezes; [1] solidifies; a liquid becomes a solid.	freezing; solidification	freeze; solidify	●		
+fyubetu	結果	1	凍った、固まった	[1] が凍った、固まった状態。液体が個体になった状態。	氷結	凍った、固まった	●		frozen; solidified	[1] is frozen; [1] is solidified; a liquid has become a solid.	frozen state	be frozen; be solidified	●		
+muda	名称	0	空気	空気。代表的な気体。	空気		空気の		air	Air; the most typical gas.	air		of air		
+muboka	過程	1	吸う	[1] が吸われる。気体が中へ入ること。(主題を伴って) [主題] が [1] を吸う。	吸入	吸われる	●		inhale; suck in	[1] is drawn in; gas enters; (with topic) [topic] inhales [1].	inhalation	be inhaled	●		mubyukye
+mubota	結果	1	吸った	[1] が吸われた状態。	吸い込んだ状態	吸われた	●		inhaled	[1] has been drawn in.	inhaled state	have been inhaled	●		mubyutye
+mubyukye	過程	1	吹く、吐く	[1] が吹かれる、吐かれる。気体が外へ出ること。(主題を伴って) [主題] が [1] を吹く、吐く。	吹くこと、呼気	吹かれる、吐かれる	●		blow; exhale	[1] is blown out; gas goes out; (with topic) [topic] blows or exhales [1].	blowing; exhalation	be blown; be exhaled	●		muboka
+mubyutye	結果	1	吹いた、吐いた	[1] が吹かれた、吐かれた状態。	吐き出した状態	吹かれた、吐かれた	●		blown; exhaled	[1] has been blown out.	exhaled state	have been blown	●		mubota
+fyupyubusi	名称	0	涙	涙。目の液体。【熟語】{a} ' {goskis} {fyupyubusi} , (私は涙を流す、泣く)	涙		涙の		tear	Tear; the liquid of the eye. 【Idiom】{a} ' {goskis} {fyupyubusi} , (I shed tears; I cry)	tear		of tear		
+fyudasbano	名称	0	川	[合成語] {fyuda} + {bano} 川。	川		川の		river	[Compound] {fyuda} + {bano} river.	river		of river		
+bepyo	名称	0	土	土。植物を育む物質。	土		土の		soil	Soil; the substance that nurtures plants.	soil		of soil		
+bedu	名称	0	石	石。	石		石の		stone	Stone.	stone		of stone		
+bada	名称	0	山	山。	山		山の		mountain	Mountain.	mountain		of mountain		
+fasi	名称	0	火	火。	火		火の		fire	Fire.	fire		of fire		
+fasika	過程	1	燃える	[1] が燃える。(主題を伴って) [主題] が [1] を燃やす。	燃焼	燃える	●		burn	[1] burns; (with topic) [topic] burns [1].	burning	burn	●		
+fasita	結果	1	燃えた、焼けた	[1] が燃えた、焼けた状態。	焼け跡	燃えた、焼けた	●		burnt	[1] has burned; burnt state.	burn mark	be burnt	●		
+fubesfasita	名称	0	灰	[合成語] {fube} + {fasita} 灰。	灰		灰の		ash	[Compound] {fube} + {fasita} ash.	ash		of ash		
+bedusfasita	名称	0	石炭	[合成語] {bedu} + {fasita} 石炭。	石炭		石炭の		coal	[Compound] {bedu} + {fasita} coal.	coal		of coal		
+qafusfasi	名称	0	煙	[合成語] {qafu} + {fasi} 煙。	煙		煙の		smoke	[Compound] {qafu} + {fasi} smoke.	smoke		of smoke		
 pyosabu	名称	0	葉	葉	葉		葉の		leaf	Leaf.	leaf		of leaf		
+pyoda	名称	0	木	木。	木		木の		tree	Tree.	tree		of tree		
+pyofubu	名称	0	根	根。	根		根の		root	Root.	root		of root		
+pyosi	名称	0	花	花。	花		花の		flower	Flower.	flower		of flower		
+pyoke	名称	0	種子	種子。	種子		種子の		seed	Seed.	seed		of seed		
+pyodasfasita	名称	0	木炭	[合成語] {pyoda} + {fasita} 木炭。	木炭		木炭の		charcoal	[Compound] {pyoda} + {fasita} charcoal.	charcoal		of charcoal		
 pyake	状態	1	男	男、オス	男、オス	男である	●		male	Male.	male	be male	●		
 pyate	状態	1	女	女、メス	女、メス	女である	●		female	Female.	female	be female	●		
 panosnafityespyake	名称	0	父	[合成語] {pano} + {nafitye} + {pyake} 父。	父		父の		father	[Compound] {pano} + {nafitye} + {pyake} father.	father		of father; father's		
@@ -252,3 +333,6 @@ panosnaditaspyake	名称	0	息子	[合成語] {pano} + {nadita} + {pyake} 息子
 panosnaditaspyate	名称	0	娘	[合成語] {pano} + {nadita} + {pyate} 娘。	娘		娘の		daughter	[Compound] {pano} + {nadita} + {pyate} daughter.	daughter		of daughter; daughter's		
 panosnafitye	名称	0	親	[合成語] {pano} + {nafitye} 親。	親		親の		parent	[Compound] {pano} + {nafitye} parent.	parent		of parent; parent's		
 panosnadita	名称	0	子	[合成語] {pano} + {nadita} 子。	子		子の		child	[Compound] {pano} + {nadita} child.	child		of child; child's		
+panoski	過程	2	結婚	[合成語] {pano} + {ki}。[1] と [2] が結婚する。	結婚	結婚する		●	marry	[Compound] {pano} + {ki}; [1] and [2] get married.	marriage	get married		●	
+panoskispyake	名称	0	夫	[合成語] {pano} + {ki} + {pyake} 夫。	夫		夫の		husband	[Compound] {pano} + {ki} + {pyake} husband.	husband		of husband; husband's		
+panoskispyate	名称	0	妻	[合成語] {pano} + {ki} + {pyate} 妻。	妻		妻の		wife	[Compound] {pano} + {ki} + {pyate} wife.	wife		of wife; wife's		
